@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.example.b5.B5ApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-05-18T15:03:29.528Z" hostname="WINDOWS-PC" time="11.828">
+  <properties/>
+  <testcase name="contextLoads()" classname="org.example.b5.B5ApplicationTests" time="0.455"/>
+  <system-out><![CDATA[22:03:30.001 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [org.example.b5.B5ApplicationTests]: B5ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+22:03:30.209 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration org.example.b5.B5Application for test class org.example.b5.B5ApplicationTests
+22:03:30.412 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [org.example.b5.B5ApplicationTests]: B5ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+22:03:30.415 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration org.example.b5.B5Application for test class org.example.b5.B5ApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.6)
+
+2026-05-18T22:03:31.331+07:00  INFO 147832 --- [b5] [    Test worker] org.example.b5.B5ApplicationTests        : Starting B5ApplicationTests using Java 21.0.10 with PID 147832 (started by Windows in C:\Users\Windows\Downloads\IT211\Session4\PTIT_CNTT1_IT211_Session04\b5)
+2026-05-18T22:03:31.334+07:00  INFO 147832 --- [b5] [    Test worker] org.example.b5.B5ApplicationTests        : No active profile set, falling back to 1 default profile: "default"
+2026-05-18T22:03:33.026+07:00  INFO 147832 --- [b5] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-18T22:03:33.176+07:00  INFO 147832 --- [b5] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 130 ms. Found 2 JPA repository interfaces.
+2026-05-18T22:03:34.875+07:00  INFO 147832 --- [b5] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-18T22:03:35.451+07:00  INFO 147832 --- [b5] [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:974bafcf-e193-4d43-b279-47e8efde0855 user=SA
+2026-05-18T22:03:35.456+07:00  INFO 147832 --- [b5] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-18T22:03:35.555+07:00  INFO 147832 --- [b5] [    Test worker] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-18T22:03:35.712+07:00  INFO 147832 --- [b5] [    Test worker] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-18T22:03:36.715+07:00  INFO 147832 --- [b5] [    Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-18T22:03:36.834+07:00  INFO 147832 --- [b5] [    Test worker] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:974bafcf-e193-4d43-b279-47e8efde0855]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: 974BAFCF-E193-4D43-B279-47E8EFDE0855/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-18T22:03:38.060+07:00  INFO 147832 --- [b5] [    Test worker] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-18T22:03:38.127+07:00  INFO 147832 --- [b5] [    Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-18T22:03:38.276+07:00  INFO 147832 --- [b5] [    Test worker] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-18T22:03:39.747+07:00  WARN 147832 --- [b5] [    Test worker] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-18T22:03:40.721+07:00  INFO 147832 --- [b5] [    Test worker] org.example.b5.B5ApplicationTests        : Started B5ApplicationTests in 10.16 seconds (process running for 13.693)
+]]></system-out>
+  <system-err><![CDATA[Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\Windows\.gradle\caches\modules-2\files-2.1\net.bytebuddy\byte-buddy-agent\1.17.8\f09415827a71be7ed621c7bd02550678f28bc81c\byte-buddy-agent-1.17.8.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>

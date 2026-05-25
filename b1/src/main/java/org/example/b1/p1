@@ -1,0 +1,33 @@
+Client nhận:
+
+[Movie@3a1b2c3d, Movie@7f8e9d]
+
+thay vì JSON vì phương thức:
+
+return movies.toString();
+
+đang trả về kiểu String, không phải object JSON.
+
+Nguyên nhân
+
+movies là:
+
+List<Movie>
+
+Khi gọi:
+
+movies.toString()
+
+Java sẽ gọi toString() của từng object Movie.
+
+Nhưng class Movie không override toString() nên Java dùng mặc định từ class Object:
+
+TênClass@HashCode
+Vì sao không tự chuyển thành JSON?
+
+Trong Spring Boot, Jackson chỉ tự convert sang JSON khi method trả về:
+
+object
+list
+entity
+DTO
